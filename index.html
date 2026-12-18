@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d5b43">
+  <title>দারুল হুদা মহিলা মাদরাসা | অনলাইন একাডেমি</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="mark">✦</div><div><h1>দারুল হুদা মহিলা মাদরাসা</h1><p>অনলাইন একাডেমি</p></div></div>
+  <a class="navlink" href="#account">শিক্ষার্থী প্রবেশ</a>
+</header>
+<main>
+  <section class="hero">
+    <span class="eyebrow">জ্ঞান • আদব • আমল</span>
+    <h2>ইলমের আলোয় গড়ি সুন্দর আগামী</h2>
+    <p>নাজেরা, হিফজুল কুরআন ও কিতাব বিভাগের শিক্ষার্থীদের জন্য অনলাইন শিক্ষাসেবা।</p>
+    <a class="primary" href="#account">নিবন্ধন / লগইন</a>
+  </section>
+  <section class="departments">
+    <h2>আমাদের বিভাগসমূহ</h2>
+    <div class="cards">
+      <article><span>📖</span><h3>নাজেরা</h3><p>সহিহভাবে কুরআন তিলাওয়াত শিক্ষা।</p></article>
+      <article><span>🌙</span><h3>হিফজুল কুরআন</h3><p>পবিত্র কুরআন মুখস্থ ও পুনরাবৃত্তি।</p></article>
+      <article><span>📚</span><h3>কিতাব</h3><p>ইসলামি জ্ঞান ও কিতাবি শিক্ষা।</p></article>
+    </div>
+  </section>
+  <section id="account" class="account">
+    <div class="section-head"><h2>শিক্ষার্থী অ্যাকাউন্ট</h2><p>অভিভাবকের মোবাইল নম্বর দিয়ে নিবন্ধন ও লগইন করুন।</p></div>
+    <div class="panel">
+      <div class="tabs"><button id="showLogin" class="tab active">লগইন</button><button id="showSignup" class="tab">নতুন নিবন্ধন</button></div>
+      <form id="loginForm">
+        <label>অভিভাবকের মোবাইল নম্বর<input id="loginPhone" type="tel" inputmode="tel" placeholder="+8801XXXXXXXXX" required></label>
+        <label>পাসওয়ার্ড<input id="loginPassword" type="password" autocomplete="current-password" required></label>
+        <button class="primary full" type="submit">লগইন করুন</button>
+      </form>
+      <form id="signupForm" class="hidden">
+        <label>শিক্ষার্থীর নাম<input id="studentName" type="text" placeholder="শিক্ষার্থীর পূর্ণ নাম" required></label>
+        <label>অভিভাবকের মোবাইল নম্বর<input id="guardianPhone" type="tel" inputmode="tel" placeholder="+8801XXXXXXXXX" required></label>
+        <small>বাংলাদেশি নম্বর আন্তর্জাতিক ফরম্যাটে লিখুন, যেমন +8801XXXXXXXXX।</small>
+        <label>বিভাগ<select id="department" required><option value="">বিভাগ নির্বাচন করুন</option><option>নাজেরা</option><option>হিফজুল কুরআন</option><option>কিতাব</option></select></label>
+        <label>পাসওয়ার্ড<input id="signupPassword" type="password" minlength="8" autocomplete="new-password" required></label>
+        <label>পাসওয়ার্ড পুনরায় লিখুন<input id="confirmPassword" type="password" minlength="8" autocomplete="new-password" required></label>
+        <button class="primary full" type="submit">নিবন্ধন করুন</button>
+      </form>
+      <form id="otpForm" class="hidden">
+        <p>আপনার অভিভাবকের মোবাইলে পাঠানো যাচাইকরণ কোড লিখুন।</p>
+        <label>এসএমএস কোড<input id="otpCode" inputmode="numeric" autocomplete="one-time-code" required></label>
+        <button class="primary full" type="submit">নম্বর যাচাই করুন</button>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+  <section id="dashboard" class="dashboard hidden">
+    <div class="section-head"><h2>শিক্ষার্থী ড্যাশবোর্ড</h2><p id="welcome"></p></div>
+    <div class="panel">
+      <p id="approvalStatus"></p>
+      <div id="studentContent" class="hidden">
+        <h3>নোটিশ</h3><div id="notices"></div>
+        <h3>শিক্ষাসামগ্রী</h3><div id="materials"></div>
+        <h3>ফলাফল</h3><div id="results"></div>
+      </div>
+      <button id="logout" class="secondary">লগআউট</button>
+    </div>
+  </section>
+</main>
+<footer><strong>দারুল হুদা মহিলা মাদরাসা</strong><p>মীরসরাই বাজার থেকে ১ কিলোমিটার উত্তরে, বিসিক গেট সংলগ্ন, মীরসরাই, চট্টগ্রাম।</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
